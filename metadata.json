@@ -1,0 +1,5 @@
+{
+  "name": "Overhead Flight Tracker",
+  "description": "Identifies the aircraft flying directly overhead a specific location and displays its details using real-time aviation data and AI enhancement.",
+  "requestFramePermissions": []
+}
